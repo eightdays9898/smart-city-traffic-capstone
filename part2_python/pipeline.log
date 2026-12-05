@@ -68,3 +68,12 @@
 2026-12-05 22:17:16,687 | INFO | __main__ | All five visualisations generated successfully
 2026-12-05 22:17:16,723 | INFO | __main__ | Saved visualisation summary: C:\Users\redacted\Desktop\capstone project\part2\data\visualization_summary.json
 2026-12-05 22:17:16,723 | INFO | __main__ | ===== TASK 3 COMPLETED =====
+2026-12-05 22:41:51,438 | INFO | __main__ | ===== TASK 4: APPLICATION STARTED =====
+2026-12-05 22:41:51,524 | INFO | __main__ | Loaded featured dataset: 48187 rows, 38 columns
+2026-12-05 22:41:51,526 | INFO | __main__ | Available date range: 2012-10-02 09:00:00 to 2018-09-30 23:00:00
+2026-12-05 22:42:12,311 | INFO | __main__ | Command invoked: query_traffic | date='2017-09-04' | hour='15'
+2026-12-05 22:42:23,867 | INFO | __main__ | Command invoked: identify_high_traffic | threshold='5500'
+2026-12-05 22:42:35,381 | INFO | __main__ | Command invoked: compare_weekday_weekend | arguments=none
+2026-12-05 22:42:59,368 | INFO | __main__ | Command invoked: recommend_travel | day_type='weekday' | start_hour='8' | end_hour='18' | weather='All'
+2026-12-05 22:43:21,732 | INFO | __main__ | Command invoked: query_weather | weather='clear'
+2026-12-05 22:43:34,905 | ERROR | __main__ | Invalid input for command '9': Invalid command. Please select a number from 0 to 5.
