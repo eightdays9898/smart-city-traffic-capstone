@@ -1,0 +1,75 @@
+{
+    "random_state": 42,
+    "feature_columns": [
+        "hour",
+        "day_of_week",
+        "month",
+        "hour_sin",
+        "hour_cos",
+        "day_sin",
+        "day_cos",
+        "temp",
+        "rain_1h",
+        "snow_1h",
+        "clouds_all",
+        "is_weekend",
+        "is_holiday",
+        "is_raining",
+        "is_snowing",
+        "is_severe_weather",
+        "is_low_visibility",
+        "is_high_temperature",
+        "weather_main"
+    ],
+    "numeric_features": [
+        "hour",
+        "day_of_week",
+        "month",
+        "hour_sin",
+        "hour_cos",
+        "day_sin",
+        "day_cos",
+        "temp",
+        "rain_1h",
+        "snow_1h",
+        "clouds_all",
+        "is_weekend",
+        "is_holiday",
+        "is_raining",
+        "is_snowing",
+        "is_severe_weather",
+        "is_low_visibility",
+        "is_high_temperature"
+    ],
+    "categorical_features": [
+        "weather_main"
+    ],
+    "classification_target": "high_risk",
+    "regression_target": "traffic_volume",
+    "best_classifier": "Random Forest Classifier",
+    "best_regressor": "Random Forest Regressor",
+    "classification_selection_metric": "F1",
+    "regression_selection_metric": "MAE",
+    "congestion_thresholds": {
+        "Q1": 1160.0,
+        "Q2": 3331.0,
+        "Q3": 4924.0
+    },
+    "severe_weather": [
+        "Snow",
+        "Squall",
+        "Thunderstorm"
+    ],
+    "low_visibility_weather": [
+        "Fog",
+        "Haze",
+        "Mist",
+        "Smoke"
+    ],
+    "validation_start": "2017-05-10 05:00:00",
+    "test_start": "2018-01-19 15:00:00",
+    "sklearn_version": "1.6.1",
+    "pandas_version": "2.2.3",
+    "numpy_version": "2.4.6",
+    "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]"
+}
