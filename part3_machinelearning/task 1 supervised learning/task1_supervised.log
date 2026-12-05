@@ -1,0 +1,56 @@
+2026-12-05 15:47:50,937 | INFO | supervised_learning | Part 3 Task 1 started
+2026-12-05 15:48:01,230 | INFO | supervised_learning | Raw dataset loaded: 48204 rows, 9 columns
+2026-12-05 15:48:22,420 | INFO | supervised_learning | Removed 0 invalid timestamps
+2026-12-05 15:48:22,499 | INFO | supervised_learning | Removed 17 exact duplicates
+2026-12-05 15:48:22,503 | INFO | supervised_learning | Removed 0 invalid traffic targets
+2026-12-05 15:48:22,526 | INFO | supervised_learning | Basic cleaning completed: 48187 rows
+2026-12-05 15:48:35,447 | INFO | supervised_learning | temp: 10 readings require imputation
+2026-12-05 15:48:35,449 | INFO | supervised_learning | rain_1h: 1 readings require imputation
+2026-12-05 15:48:35,452 | INFO | supervised_learning | snow_1h: 0 readings require imputation
+2026-12-05 15:48:35,455 | INFO | supervised_learning | clouds_all: 0 readings require imputation
+2026-12-05 15:49:00,199 | INFO | supervised_learning | Chronological data splitting completed
+2026-12-05 15:49:31,122 | INFO | supervised_learning | Training weather imputation completed
+2026-12-05 15:49:31,125 | INFO | supervised_learning | Validation weather imputation completed
+2026-12-05 15:49:31,129 | INFO | supervised_learning | Test weather imputation completed
+2026-12-05 15:49:43,625 | INFO | supervised_learning | Common time and weather features created
+2026-12-05 15:49:52,009 | INFO | supervised_learning | Training quartiles: Q1=1160.00, Q2=3331.00, Q3=4924.00
+2026-12-05 15:50:40,885 | INFO | supervised_learning | Common input feature set: 19 columns
+2026-12-05 15:51:12,878 | INFO | supervised_learning | Training classifier: Dummy Classifier
+2026-12-05 15:51:13,014 | INFO | supervised_learning | Dummy Classifier training completed in 0.13 seconds
+2026-12-05 15:51:13,018 | INFO | supervised_learning | Training classifier: Logistic Regression
+2026-12-05 15:51:13,933 | INFO | supervised_learning | Logistic Regression training completed in 0.91 seconds
+2026-12-05 15:51:13,936 | INFO | supervised_learning | Training classifier: Random Forest Classifier
+2026-12-05 15:51:19,522 | INFO | supervised_learning | Random Forest Classifier training completed in 5.58 seconds
+2026-12-05 15:51:33,585 | INFO | supervised_learning | Validation metrics for Dummy Classifier: {'Accuracy': 0.8758592246356888, 'Precision': 0.0, 'Recall': 0.0, 'F1': 0.0, 'ROC AUC': np.float64(0.5), 'Model': 'Dummy Classifier', 'Training Time (s)': 0.1288333719999173}
+2026-12-05 15:51:33,690 | INFO | supervised_learning | Validation metrics for Logistic Regression: {'Accuracy': 0.9697552928237558, 'Precision': 0.8124428179322964, 'Recall': 0.9833887043189369, 'F1': 0.8897795591182365, 'ROC AUC': np.float64(0.9962484006206833), 'Model': 'Logistic Regression', 'Training Time (s)': 0.9097704250000334}
+2026-12-05 15:51:34,272 | INFO | supervised_learning | Validation metrics for Random Forest Classifier: {'Accuracy': 0.989689304371735, 'Precision': 0.9404255319148936, 'Recall': 0.9789590254706534, 'F1': 0.9593054801953337, 'ROC AUC': np.float64(0.9980033071366257), 'Model': 'Random Forest Classifier', 'Training Time (s)': 5.584916664000048}
+2026-12-05 15:51:42,715 | INFO | supervised_learning | Selected classifier: Random Forest Classifier
+2026-12-05 15:52:05,009 | INFO | supervised_learning | Saved figure: /content/capstone_part3/figures/logistic_regression_confusion_matrix.png
+2026-12-05 15:52:05,917 | INFO | supervised_learning | Saved figure: /content/capstone_part3/figures/random_forest_classifier_confusion_matrix.png
+2026-12-05 15:52:17,582 | INFO | supervised_learning | Saved figure: /content/capstone_part3/figures/classification_roc_curves.png
+2026-12-05 15:52:38,706 | INFO | supervised_learning | Training regression model: Dummy Regressor
+2026-12-05 15:52:38,751 | INFO | supervised_learning | Dummy Regressor training completed in 0.04 seconds
+2026-12-05 15:52:38,754 | INFO | supervised_learning | Training regression model: Linear Regression
+2026-12-05 15:52:38,857 | INFO | supervised_learning | Linear Regression training completed in 0.10 seconds
+2026-12-05 15:52:38,860 | INFO | supervised_learning | Training regression model: Random Forest Regressor
+2026-12-05 15:53:00,434 | INFO | supervised_learning | Random Forest Regressor training completed in 21.57 seconds
+2026-12-05 15:53:05,025 | INFO | supervised_learning | Validation metrics for Dummy Regressor: {'MAE': 1722.9686554852901, 'R-squared': -7.141717894132427e-05, 'Model': 'Dummy Regressor', 'Training Time (s)': 0.04278638400001}
+2026-12-05 15:53:05,036 | INFO | supervised_learning | Validation metrics for Linear Regression: {'MAE': 815.4160423372133, 'R-squared': 0.7183355230314703, 'Model': 'Linear Regression', 'Training Time (s)': 0.10077934900004948}
+2026-12-05 15:53:05,197 | INFO | supervised_learning | Validation metrics for Random Forest Regressor: {'MAE': 279.6874360819929, 'R-squared': 0.940740515512561, 'Model': 'Random Forest Regressor', 'Training Time (s)': 21.56597263499998}
+2026-12-05 15:53:05,211 | INFO | supervised_learning | Selected regression model: Random Forest Regressor
+2026-12-05 15:53:31,048 | INFO | supervised_learning | Saved figure: /content/capstone_part3/figures/linear_regression_actual_vs_predicted.png
+2026-12-05 15:53:33,158 | INFO | supervised_learning | Saved figure: /content/capstone_part3/figures/random_forest_regressor_actual_vs_predicted.png
+2026-12-05 15:53:43,492 | INFO | supervised_learning | Saved figure: /content/capstone_part3/figures/regression_residuals.png
+2026-12-05 15:53:53,200 | INFO | supervised_learning | Saved feature importance for Random Forest Classifier
+2026-12-05 15:53:56,422 | INFO | supervised_learning | Saved feature importance for Random Forest Regressor
+2026-12-05 15:54:18,170 | INFO | supervised_learning | Saved classification model: /content/capstone_part3/models/dummy_classifier.joblib
+2026-12-05 15:54:18,177 | INFO | supervised_learning | Saved classification model: /content/capstone_part3/models/logistic_regression.joblib
+2026-12-05 15:54:18,443 | INFO | supervised_learning | Saved classification model: /content/capstone_part3/models/random_forest_classifier.joblib
+2026-12-05 15:54:18,451 | INFO | supervised_learning | Saved regression model: /content/capstone_part3/models/dummy_regressor.joblib
+2026-12-05 15:54:18,458 | INFO | supervised_learning | Saved regression model: /content/capstone_part3/models/linear_regression.joblib
+2026-12-05 15:54:24,184 | INFO | supervised_learning | Saved regression model: /content/capstone_part3/models/random_forest_regressor.joblib
+2026-12-05 15:54:37,451 | INFO | supervised_learning | Saved final modelling datasets
+2026-12-05 15:55:09,010 | INFO | supervised_learning | Saved model and imputation metadata
+2026-12-05 15:55:23,477 | INFO | supervised_learning | Saved test predictions
+2026-12-05 15:55:33,314 | INFO | supervised_learning | Saved model verification passed
+2026-12-05 15:55:40,859 | INFO | supervised_learning | Part 3 Task 1 completed
