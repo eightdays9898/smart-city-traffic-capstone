@@ -38,3 +38,17 @@
 2026-12-05 21:49:25,180 | INFO | __main__ | Total rows removed during cleaning: 17
 2026-12-05 21:49:25,414 | INFO | __main__ | Successfully saved cleaned dataset: C:\Users\redacted\Desktop\capstone project\part2\data\cleaned_traffic.csv
 2026-12-05 21:49:25,418 | INFO | __main__ | ===== DATA PIPELINE COMPLETED =====
+2026-12-05 22:01:42,388 | INFO | __main__ | ===== TASK 2: FEATURE ENGINEERING STARTED =====
+2026-12-05 22:01:42,449 | INFO | __main__ | Loaded cleaned dataset: 48187 rows, 9 columns
+2026-12-05 22:01:42,450 | INFO | __main__ | Before feature engineering: 48187 rows, 9 columns
+2026-12-05 22:01:42,508 | INFO | __main__ | Created 10 time and calendar features
+2026-12-05 22:01:42,553 | INFO | __main__ | Created 5 derived weather indicators
+2026-12-05 22:01:42,554 | INFO | __main__ | Created 11 one-hot weather columns
+2026-12-05 22:01:42,569 | INFO | __main__ | Created normalised feature: temp_scaled
+2026-12-05 22:01:42,572 | INFO | __main__ | Created normalised feature: rain_1h_scaled
+2026-12-05 22:01:42,599 | INFO | __main__ | Created quartile-based congestion category
+2026-12-05 22:01:42,660 | INFO | __main__ | All engineered feature validation checks passed
+2026-12-05 22:01:42,662 | INFO | __main__ | After feature engineering: 48187 rows, 38 columns
+2026-12-05 22:01:43,326 | INFO | __main__ | Saved featured dataset: C:\Users\redacted\Desktop\capstone project\part2\data\featured_traffic.csv
+2026-12-05 22:01:43,326 | INFO | __main__ | Saved feature metadata: C:\Users\redacted\Desktop\capstone project\part2\data\feature_metadata.json
+2026-12-05 22:01:43,326 | INFO | __main__ | ===== FEATURE ENGINEERING COMPLETED =====
