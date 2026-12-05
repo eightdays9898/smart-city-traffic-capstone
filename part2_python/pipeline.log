@@ -1,0 +1,40 @@
+2026-12-05 21:49:24,766 | INFO | __main__ | ===== TASK 1: DATA PIPELINE STARTED =====
+2026-12-05 21:49:24,828 | INFO | __main__ | Successfully loaded raw CSV: C:\Users\redacted\Desktop\capstone project\part2\data\raw_traffic.csv
+2026-12-05 21:49:24,828 | INFO | __main__ | Raw dataset shape: 48204 rows, 9 columns
+2026-12-05 21:49:24,844 | INFO | __main__ | Schema validation passed: all 9 required columns are present
+2026-12-05 21:49:24,844 | INFO | __main__ | Starting data cleaning
+2026-12-05 21:49:24,876 | INFO | __main__ | No categorical standardisation required for holiday
+2026-12-05 21:49:24,876 | INFO | __main__ | No missing categorical values in holiday
+2026-12-05 21:49:24,876 | INFO | __main__ | No categorical standardisation required for weather_main
+2026-12-05 21:49:24,876 | INFO | __main__ | No missing categorical values in weather_main
+2026-12-05 21:49:24,892 | WARNING | __main__ | Standardised 1730 rows in weather_description to resolve inconsistent text values
+2026-12-05 21:49:24,892 | INFO | __main__ | No missing categorical values in weather_description
+2026-12-05 21:49:24,941 | INFO | __main__ | No missing or invalid timestamps found
+2026-12-05 21:49:24,941 | INFO | __main__ | Successfully parsed date_time as datetime
+2026-12-05 21:49:24,941 | INFO | __main__ | Numeric type validation passed: temp
+2026-12-05 21:49:24,941 | INFO | __main__ | Numeric type validation passed: rain_1h
+2026-12-05 21:49:24,949 | INFO | __main__ | Numeric type validation passed: snow_1h
+2026-12-05 21:49:24,951 | INFO | __main__ | Numeric type validation passed: clouds_all
+2026-12-05 21:49:24,953 | INFO | __main__ | Numeric type validation passed: traffic_volume
+2026-12-05 21:49:25,075 | WARNING | __main__ | Removed 17 exact duplicate rows to avoid double-counting identical records
+2026-12-05 21:49:25,077 | INFO | __main__ | Duplicate removal: 48204 rows before, 48187 rows after
+2026-12-05 21:49:25,079 | WARNING | __main__ | Retained 7612 additional records with repeated timestamps because weather observations may differ
+2026-12-05 21:49:25,082 | INFO | __main__ | Traffic volume validation passed
+2026-12-05 21:49:25,088 | WARNING | __main__ | Detected 10 missing or implausible measurements in temp
+2026-12-05 21:49:25,093 | WARNING | __main__ | Imputed 4 invalid temp readings for calendar month 1 using monthly median of 266.8300
+2026-12-05 21:49:25,096 | WARNING | __main__ | Imputed 6 invalid temp readings for calendar month 2 using monthly median of 266.5100
+2026-12-05 21:49:25,098 | INFO | __main__ | Completed outlier handling for temp: 10 affected rows
+2026-12-05 21:49:25,098 | WARNING | __main__ | Detected 1 missing or implausible measurements in rain_1h
+2026-12-05 21:49:25,110 | WARNING | __main__ | Imputed 1 invalid rain_1h readings for calendar month 7 using monthly median of 0.0000
+2026-12-05 21:49:25,114 | INFO | __main__ | Completed outlier handling for rain_1h: 1 affected rows
+2026-12-05 21:49:25,115 | INFO | __main__ | Outlier validation passed: snow_1h
+2026-12-05 21:49:25,115 | INFO | __main__ | Outlier validation passed: clouds_all
+2026-12-05 21:49:25,129 | INFO | __main__ | No additional duplicates after imputation
+2026-12-05 21:49:25,137 | INFO | __main__ | Sorted cleaned dataset chronologically
+2026-12-05 21:49:25,157 | INFO | __main__ | All final data validation checks passed
+2026-12-05 21:49:25,157 | INFO | __main__ | Remaining missing values: 0
+2026-12-05 21:49:25,177 | INFO | __main__ | Remaining exact duplicates: 0
+2026-12-05 21:49:25,179 | INFO | __main__ | Cleaning completed: 48187 rows, 9 columns
+2026-12-05 21:49:25,180 | INFO | __main__ | Total rows removed during cleaning: 17
+2026-12-05 21:49:25,414 | INFO | __main__ | Successfully saved cleaned dataset: C:\Users\redacted\Desktop\capstone project\part2\data\cleaned_traffic.csv
+2026-12-05 21:49:25,418 | INFO | __main__ | ===== DATA PIPELINE COMPLETED =====
