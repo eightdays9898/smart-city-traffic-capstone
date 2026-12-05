@@ -1,0 +1,22 @@
+Figure 1 — Hourly traffic demand
+The hourly traffic profile demonstrates substantial variation in traffic demand throughout the day. The highest average traffic volume was recorded at 1600h, with approximately 5664 vehicles, while the lowest average was recorded at 0300h, with approximately 371 vehicles.
+These recurring differences suggest that time of day is an important variable for understanding traffic demand. Identifying peak and off-peak periods could support traffic monitoring, resource allocation and recommendations for lower-traffic travel windows.
+
+Figure 2 — Weekday versus weekend traffic
+The weekday and weekend traffic profiles reveal differences in both the timing and magnitude of traffic demand. Average weekday traffic was 3533 vehicles, compared with 2570 vehicles during weekends. The busiest weekday hour was 1600h, while weekend traffic peaked at 1200h.
+These differences may reflect variations in commuting, recreational travel and other activities. The findings support incorporating day-of-week and weekend indicators into subsequent predictive models and developing travel recommendations that account for different day types.
+
+Figure 3 — Weather and traffic
+Average traffic volume varied across weather conditions. Clouds condition recorded the highest average traffic volume of approximately 3618 vehicles, while Squall condition recorded the lowest average of approximately 2062 vehicles.
+However, some weather categories contained relatively few observations, limiting the representativeness of their averages. Differences in traffic volume may also be influenced by time of day, season and travel behaviour.
+Weather conditions may therefore provide supplementary information for traffic analysis, but their effects should be examined alongside other relevant variables.
+
+Figure 4 — Temperature versus traffic
+The scatter plot demonstrates considerable variation in traffic volume across the observed temperature range. The Pearson correlation coefficient of 0.1323 indicates a very weak positive linear relationship between temperature and traffic volume.
+The dispersion of observations around the fitted trend line suggests that temperature alone has limited explanatory power if the correlation remains weak.
+Other variables, including time of day, day of week and weather conditions, should be incorporated into subsequent traffic prediction models. The observed correlation does not establish causation.
+
+Figure 5 — Traffic volume distribution
+The traffic volume distribution demonstrates substantial variation in recorded traffic demand, with observations ranging from 0 to 7280 vehicles. The mean and median were approximately 3260 and 3379 vehicles respectively.
+Approximately 15% of observations exceeded the fixed congestion threshold of 5,500 vehicles used in Part 1.
+The wide distribution indicates that average traffic volume alone is insufficient to describe traffic conditions. Understanding the distribution of demand can support the identification of high-traffic periods and the development of appropriate traffic classification and prediction models.
