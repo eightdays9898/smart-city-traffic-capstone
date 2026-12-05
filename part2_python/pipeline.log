@@ -52,3 +52,19 @@
 2026-12-05 22:01:43,326 | INFO | __main__ | Saved featured dataset: C:\Users\redacted\Desktop\capstone project\part2\data\featured_traffic.csv
 2026-12-05 22:01:43,326 | INFO | __main__ | Saved feature metadata: C:\Users\redacted\Desktop\capstone project\part2\data\feature_metadata.json
 2026-12-05 22:01:43,326 | INFO | __main__ | ===== FEATURE ENGINEERING COMPLETED =====
+2026-12-05 22:17:10,712 | INFO | __main__ | ===== TASK 3: VISUALISATIONS STARTED =====
+2026-12-05 22:17:10,824 | INFO | __main__ | Loaded featured dataset: 48187 rows, 38 columns
+2026-12-05 22:17:10,824 | INFO | __main__ | Featured dataset validation passed
+2026-12-05 22:17:10,824 | INFO | __main__ | Starting visualisation generation
+2026-12-05 22:17:10,842 | DEBUG | __main__ | Hourly traffic averages: {0: 834.9847740667976, 1: 516.3390327308256, 2: 388.35364041604754, 3: 371.0908641975309, 4: 702.5518890483022, 5: 2094.573436742608, 6: 4140.503593675132, 7: 4740.181337181337, 8: 4587.497115384615, 9: 4385.277502477701, 10: 4184.135838150289, 11: 4465.569230769231, 12: 4718.031729785056, 13: 4714.6528361344535, 14: 4931.888776028441, 15: 5240.459906880496, 16: 5663.756539235413, 17: 5310.076047594413, 18: 4263.563792233989, 19: 3275.2064384261625, 20: 2834.66750884285, 21: 2668.940464177598, 22: 2199.405717151454, 23: 1469.1352941176472}
+2026-12-05 22:17:12,463 | INFO | __main__ | Figure successfully saved: C:\Users\redacted\Desktop\capstone project\part2\figures\01_hourly_traffic.png
+2026-12-05 22:17:13,155 | INFO | __main__ | Figure successfully saved: C:\Users\redacted\Desktop\capstone project\part2\figures\02_weekday_weekend_traffic.png
+2026-12-05 22:17:13,347 | WARNING | __main__ | Weather categories with fewer than 30 observations: {'Squall': 4, 'Smoke': 20}
+2026-12-05 22:17:13,801 | INFO | __main__ | Figure successfully saved: C:\Users\redacted\Desktop\capstone project\part2\figures\03_weather_traffic.png
+2026-12-05 22:17:14,095 | DEBUG | __main__ | Temperature correlation: 0.132344
+2026-12-05 22:17:14,095 | DEBUG | __main__ | Trend line slope: 20.688777, intercept: -2559.313987
+2026-12-05 22:17:15,538 | INFO | __main__ | Figure successfully saved: C:\Users\redacted\Desktop\capstone project\part2\figures\04_temperature_traffic.png
+2026-12-05 22:17:16,539 | INFO | __main__ | Figure successfully saved: C:\Users\redacted\Desktop\capstone project\part2\figures\05_traffic_distribution.png
+2026-12-05 22:17:16,687 | INFO | __main__ | All five visualisations generated successfully
+2026-12-05 22:17:16,723 | INFO | __main__ | Saved visualisation summary: C:\Users\redacted\Desktop\capstone project\part2\data\visualization_summary.json
+2026-12-05 22:17:16,723 | INFO | __main__ | ===== TASK 3 COMPLETED =====
