@@ -1,8 +1,0 @@
-Metric,Value
-Selected Classifier,Random Forest Classifier
-Classification Test F1,0.9163223140495868
-Classification Test ROC AUC,0.9947156543663404
-Selected Regressor,Random Forest Regressor
-Regression Test MAE,269.9134062585965
-Regression Test R-squared,0.9374944653474743
-MAE Improvement vs Dummy (%),84.43271102777169
