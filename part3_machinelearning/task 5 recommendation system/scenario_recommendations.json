@@ -1,0 +1,22 @@
+[
+    {
+        "scenario": "Morning commute",
+        "recommendation": "For a weekday journey under clear conditions, consider travelling between 10:00-11:00. The model estimates 4,440 vehicles, compared with a historical average of 4,472 vehicles. This is 24.6% lower predicted volume than the busiest eligible hour in your range. Supported by 241 distinct historical hourly observations.\n\nHistorical model-based estimate, not a live forecast or a guarantee of shorter or safer journeys."
+    },
+    {
+        "scenario": "Afternoon travel",
+        "recommendation": "For a weekday journey across historical weather conditions, consider travelling between 18:00-19:00. The model estimates 4,450 vehicles, compared with a historical average of 4,476 vehicles. This is 25.1% lower predicted volume than the busiest eligible hour in your range. Supported by 844 distinct historical hourly observations.\n\nHistorical model-based estimate, not a live forecast or a guarantee of shorter or safer journeys."
+    },
+    {
+        "scenario": "Weekend outing",
+        "recommendation": "For a weekend journey under clear conditions, consider travelling between 08:00-09:00. The model estimates 2,353 vehicles, compared with a historical average of 2,391 vehicles. This is 45.0% lower predicted volume than the busiest eligible hour in your range. Supported by 118 distinct historical hourly observations.\n\nHistorical model-based estimate, not a live forecast or a guarantee of shorter or safer journeys."
+    },
+    {
+        "scenario": "Rainy weekday",
+        "recommendation": "For a weekday journey under rain conditions, consider travelling between 19:00-20:00. The model estimates 3,274 vehicles, compared with a historical average of 3,221 vehicles. This is 45.3% lower predicted volume than the busiest eligible hour in your range. Supported by 132 distinct historical hourly observations.\n\nHistorical model-based estimate, not a live forecast or a guarantee of shorter or safer journeys."
+    },
+    {
+        "scenario": "Flexible travel",
+        "recommendation": "For a weekend journey across historical weather conditions, consider travelling between 04:00-05:00. The model estimates 373 vehicles, compared with a historical average of 375 vehicles. This is 91.3% lower predicted volume than the busiest eligible hour in your range. Supported by 344 distinct historical hourly observations.\n\nHistorical model-based estimate, not a live forecast or a guarantee of shorter or safer journeys."
+    }
+]
