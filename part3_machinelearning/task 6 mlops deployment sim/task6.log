@@ -1,0 +1,14 @@
+2026-12-06 03:53:40,204 | INFO | __main__ | Task 6 started; sklearn=1.6.1
+2026-12-06 03:54:33,476 | INFO | __main__ | Loaded model and three chronological partitions
+2026-12-06 03:54:33,592 | INFO | __main__ | Documented deployment release traffic-v1.0.0
+2026-12-06 03:54:33,848 | INFO | __main__ | Tracked release in MLflow run f07889c65c4d46508072e28dae7c869b
+2026-12-06 03:54:33,882 | INFO | __main__ | Created FastAPI deployment script
+2026-12-06 03:54:34,104 | INFO | traffic_api | Prediction served for traffic-v1.0.0
+2026-12-06 03:54:34,139 | WARNING | traffic_api | Invalid feature schema
+2026-12-06 03:54:34,145 | INFO | __main__ | API tests passed
+2026-12-06 03:54:34,235 | INFO | __main__ | Monitoring normal: Reference replay (control)
+2026-12-06 03:54:34,414 | INFO | __main__ | Monitoring normal: Held-out test (observed)
+2026-12-06 03:54:34,451 | WARNING | __main__ | Monitoring alert: {'scenario': 'Synthetic outcome shift', 'records': 7274, 'mae': 1000.0, 'mae_limit': 343.31041044547544, 'error_alert': True, 'feature_alert': False, 'status': 'ALERT', 'ks_temp': 0.0, 'ks_rain_1h': 0.0, 'ks_clouds_all': 0.0, 'ks_hour': 0.0}
+2026-12-06 03:54:34,555 | WARNING | __main__ | Monitoring alert: {'scenario': 'Warm-condition stress test', 'records': 734, 'mae': 281.9460326959904, 'mae_limit': 343.31041044547544, 'error_alert': False, 'feature_alert': True, 'status': 'ALERT', 'ks_temp': 0.8990926587847127, 'ks_rain_1h': 0.0, 'ks_clouds_all': 0.28539406148883073, 'ks_hour': 0.4190592599973479}
+2026-12-06 03:54:35,294 | INFO | __main__ | Saved monitoring charts and alert evidence
+2026-12-06 03:54:35,329 | INFO | __main__ | Task 6 completed
