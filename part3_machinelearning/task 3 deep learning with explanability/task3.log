@@ -1,0 +1,15 @@
+2026-12-06 00:38:51,644 | INFO | Task 3 started; GPU devices: []
+2026-12-06 00:38:51,831 | INFO | train: 33497 rows
+2026-12-06 00:38:51,863 | INFO | validation: 7274 rows
+2026-12-06 00:38:51,893 | INFO | test: 7416 rows
+2026-12-06 00:38:51,913 | INFO | train: 28402 unique hours
+2026-12-06 00:38:51,919 | INFO | validation: 6086 unique hours
+2026-12-06 00:38:51,924 | INFO | test: 6087 unique hours
+2026-12-06 00:38:52,463 | INFO | train: 17251 valid sequences
+2026-12-06 00:38:52,465 | INFO | validation: 5771 valid sequences
+2026-12-06 00:38:52,467 | INFO | test: 5801 valid sequences
+2026-12-06 00:39:57,515 | INFO | LSTM trained in 64.86 seconds
+2026-12-06 00:40:33,416 | INFO | Random Forest trained in 35.47 seconds
+2026-12-06 00:40:35,982 | INFO | Evaluation completed
+2026-12-06 00:40:48,888 | INFO | SHAP explanations saved
+2026-12-06 00:40:49,669 | INFO | Saved LSTM verified; Task 3 completed
