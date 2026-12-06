@@ -1,0 +1,90 @@
+antecedents,consequents,support,confidence,lift,record_count
+day_type=Weekend + time_band=Overnight + weather_main=Mist,congestion_category=Low,0.010583767406146886,0.9139784946236559,3.7075411836375207,510
+day_type=Weekend + time_band=Overnight,congestion_category=Low,0.06385539668375288,0.8783899514701685,3.5631767481684493,3077
+day_type=Weekend + time_band=Overnight + weather_main=Clouds,congestion_category=Low,0.013655135202440492,0.8773333333333333,3.558890591239442,658
+time_band=Overnight + weather_main=Snow,congestion_category=Low,0.01340610538111939,0.8671140939597315,3.517436387375838,646
+day_type=Weekend + time_band=Overnight + weather_main=Clear,congestion_category=Low,0.02168634694004607,0.8516707416462918,3.4547906412753484,1045
+time_band=Overnight + weather_main=Clouds,congestion_category=Low,0.049100379770477515,0.8504672897196262,3.4499088550988826,2366
+day_type=Weekday + time_band=Late evening + weather_main=Clouds,congestion_category=Medium,0.031398509971569094,0.8533558939650309,3.445095548131111,1513
+day_type=Weekday + time_band=Morning peak + weather_main=Rain,congestion_category=Severe,0.0123477286405047,0.8686131386861314,3.442943268394227,595
+time_band=Overnight + weather_main=Clear,congestion_category=Low,0.06929254778259697,0.8476770753998477,3.438590389114611,3339
+time_band=Overnight,congestion_category=Low,0.21572208271940566,0.8464294438563635,3.4335293889305993,10395
+day_type=Weekday + time_band=Overnight + weather_main=Clear,congestion_category=Low,0.0476062008425509,0.8458702064896756,3.4312608502498527,2294
+time_band=Overnight + weather_main=Rain,congestion_category=Low,0.024238902608587378,0.8427128427128426,3.4184530475464054,1168
+time_band=Late evening + weather_main=Rain,congestion_category=Medium,0.016581235602963453,0.8463983050847457,3.417006964403371,799
+day_type=Weekday + time_band=Overnight + weather_main=Clouds,congestion_category=Low,0.03544524456803702,0.8405511811023622,3.4096842969761365,1708
+day_type=Weekday + time_band=Morning peak + weather_main=Clear,congestion_category=Severe,0.02479921970655986,0.8578607322325915,3.4003236903916996,1195
+day_type=Weekday + time_band=Overnight + weather_main=Rain,congestion_category=Low,0.017784879739348787,0.8377321603128054,3.398248977943695,857
+time_band=Late evening + weather_main=Clouds,congestion_category=Medium,0.04337269388009214,0.8403699236027342,3.3926696974400934,2090
+time_band=Overnight + weather_main=Mist,congestion_category=Low,0.03500944238072509,0.8355621594848934,3.389446399452695,1687
+day_type=Weekday + time_band=Overnight,congestion_category=Low,0.15186668603565276,0.8336750968329915,3.3817915557783786,7318
+day_type=Weekday + time_band=Late evening + weather_main=Rain,congestion_category=Medium,0.011953431423412954,0.8323699421965318,3.3603728556153047,576
+day_type=Weekday + time_band=Late evening,congestion_category=Medium,0.09867806669848714,0.8286859532938305,3.3455001701884894,4755
+day_type=Weekday + time_band=Late evening + weather_main=Clear,congestion_category=Medium,0.031357005001348914,0.8265864332603939,3.3370241671848695,1511
+time_band=Late evening,congestion_category=Medium,0.13692489675638658,0.8252657911194498,3.331692583501418,6598
+time_band=Late evening + weather_main=Clear,congestion_category=Medium,0.04409903085894536,0.8182518290335001,3.3033764146814066,2125
+day_type=Weekday + time_band=Morning peak + weather_main=Mist,congestion_category=Severe,0.019071533816174487,0.8331822302810518,3.3025049050385,919
+day_type=Weekend + time_band=Late evening,congestion_category=Medium,0.03824683005789943,0.8165706690296853,3.29658937906614,1843
+day_type=Weekday + time_band=Morning peak,congestion_category=Severe,0.10087783012015689,0.8262791092979772,3.2751428345596474,4861
+day_type=Weekday + time_band=Overnight + weather_main=Mist,congestion_category=Low,0.024425674974578204,0.8056125941136209,3.267956399743501,1177
+day_type=Weekend + time_band=Late evening + weather_main=Clouds,congestion_category=Medium,0.011974183908523046,0.8081232492997199,3.26248617744685,577
+day_type=Weekend + time_band=Midday + weather_main=Clouds,congestion_category=High,0.022288169008238736,0.8267898383371824,3.261606380675711,1074
+day_type=Weekday + time_band=Morning peak + weather_main=Clouds,congestion_category=Severe,0.02706124058355988,0.8190954773869347,3.2466688960141665,1304
+day_type=Weekend + time_band=Midday + weather_main=Clear,congestion_category=High,0.014962541764376284,0.8183881952326901,3.228462706809467,721
+day_type=Weekend + time_band=Late evening + weather_main=Clear,congestion_category=Medium,0.012742025857596448,0.7984395318595578,3.223391900277858,614
+time_band=Late evening + weather_main=Mist,congestion_category=Medium,0.01288729325336709,0.7961538461538462,3.214164325118581,621
+day_type=Weekend + time_band=Midday,congestion_category=High,0.05599020482702804,0.8082684242061114,3.188541183562824,2698
+day_type=Weekend + time_band=Evening peak + weather_main=Clouds,congestion_category=High,0.014132442359972608,0.7955607476635516,3.1384106219945607,681
+day_type=Weekend + time_band=Evening peak,congestion_category=High,0.034366115342312244,0.7456100855470509,2.9413600648592504,1656
+day_type=Weekend + time_band=Morning peak,congestion_category=Medium,0.03291344138460581,0.6661066778664427,2.6891490018725097,1586
+time_band=Midday + weather_main=Mist,congestion_category=High,0.014339967211073525,0.6531190926275992,2.576491994797063,691
+time_band=Morning peak + weather_main=Rain,congestion_category=Severe,0.0123477286405047,0.6384120171673819,2.5304894193670013,595
+time_band=Morning peak + weather_main=Mist,congestion_category=Severe,0.019071533816174487,0.6070013210039631,2.4059860701832667,919
+time_band=Midday + weather_main=Rain,congestion_category=High,0.017183057671156122,0.6004350978970269,2.3686587034272644,828
+time_band=Morning peak + weather_main=Clouds,congestion_category=Severe,0.02706124058355988,0.5884476534296029,2.3324444415408636,1304
+time_band=Morning peak,congestion_category=Severe,0.10087783012015689,0.5882139399806389,2.3315180657931274,4861
+time_band=Morning peak + weather_main=Clear,congestion_category=Severe,0.02479921970655986,0.5872235872235871,2.3275925802042443,1195
+time_band=Midday,congestion_category=High,0.141988503123249,0.5805192601391481,2.290092639240698,6842
+time_band=Midday + weather_main=Clear,congestion_category=High,0.034386867827422334,0.5707888391319325,2.251707064367616,1657
+time_band=Midday + weather_main=Clouds,congestion_category=High,0.05121713325170689,0.5466223698781838,2.1563726678117106,2468
+day_type=Weekday + time_band=Midday + weather_main=Clouds,congestion_category=Severe,0.03623383900222052,0.5429104477611941,2.1519474990761425,1746
+day_type=Weekday + time_band=Evening peak + weather_main=Clouds,congestion_category=Severe,0.02511050698321124,0.525629887054735,2.0834521154484262,1210
+day_type=Weekday + time_band=Midday + weather_main=Clear,congestion_category=Severe,0.021976881731587357,0.5237388724035608,2.0759566541507266,1059
+time_band=Evening peak + weather_main=Clear,congestion_category=High,0.020627970199431384,0.5204188481675394,2.0530022952639557,994
+day_type=Weekday + time_band=Midday + weather_main=Rain,congestion_category=High,0.010646024861477163,0.5114656031904288,2.0176826050705845,513
+day_type=Weekday + time_band=Evening peak + weather_main=Clear,congestion_category=Severe,0.013385352896009298,0.4912414318354913,1.947145749432987,645
+day_type=Weekday + time_band=Midday,congestion_category=High,0.08599829829622098,0.4905303030303031,1.9350948597725104,4144
+day_type=Weekday + time_band=Midday,congestion_category=Severe,0.08533421877269803,0.4867424242424243,1.9293129223467715,4112
+day_type=Weekday + time_band=Evening peak,congestion_category=Severe,0.056841056716541806,0.4856382978723404,1.9249364694887283,2739
+time_band=Evening peak + weather_main=Rain,congestion_category=High,0.010272480129495507,0.48011639185257027,1.894012981923848,495
+time_band=Evening peak,congestion_category=High,0.07761429431174383,0.4757664419285078,1.8768528479090467,3740
+time_band=Evening peak + weather_main=Clouds,congestion_category=High,0.030921202814036982,0.47181760607979734,1.8612750703370606,1490
+day_type=Weekday + time_band=Midday + weather_main=Clear,congestion_category=High,0.01942432606304605,0.4629080118694362,1.826127578219609,936
+day_type=Weekend + weather_main=Clouds,congestion_category=High,0.03986552389648661,0.45274569879802035,1.7860382306983387,1921
+day_type=Weekday + time_band=Midday + weather_main=Clouds,congestion_category=High,0.028928964243468157,0.4334577114427861,1.7099489759552629,1394
+time_band=Midday + weather_main=Clouds,congestion_category=Severe,0.039346711768734305,0.41993355481727573,1.6645009629003922,1896
+day_type=Weekend + weather_main=Mist,congestion_category=Low,0.013468362836449664,0.3916716958358479,1.5888108432731713,649
+day_type=Weekday + time_band=Evening peak + weather_main=Clear,congestion_category=High,0.010936559653018449,0.4013709063214014,1.5833696162840252,527
+time_band=Evening peak + weather_main=Clouds,congestion_category=Severe,0.02608587378338556,0.3980367321089297,1.5777079880013982,1257
+time_band=Midday + weather_main=Clear,congestion_category=Severe,0.02380310042127545,0.3951085084395453,1.5661013157996522,1147
+day_type=Weekday + weather_main=Clouds,congestion_category=Severe,0.08840558656899164,0.3902885936784242,1.5469965010761066,4260
+time_band=Midday,congestion_category=Severe,0.09232780625479901,0.37748175801798745,1.4962337314808556,4449
+day_type=Weekend + weather_main=Rain,congestion_category=High,0.011932678938302861,0.37853851217906515,1.493298017713681,575
+time_band=Midday + weather_main=Rain,congestion_category=Severe,0.010583767406146886,0.36983321247280637,1.4659170033254192,510
+day_type=Weekday + time_band=Evening peak,congestion_category=High,0.04324817896943159,0.36950354609929076,1.4576559456313158,2084
+day_type=Weekend + weather_main=Mist,congestion_category=Medium,0.012285471185174425,0.35727217863608934,1.4423487325684683,592
+time_band=Evening peak,congestion_category=Severe,0.059061572623321644,0.3620404528685918,1.4350286503560776,2846
+day_type=Weekend,congestion_category=High,0.1008363251499367,0.3546715328467153,1.3991450800887983,4859
+time_band=Evening peak + weather_main=Clear,congestion_category=Severe,0.01394566999398178,0.3518324607329843,1.3945669807798236,672
+day_type=Weekend + weather_main=Clear,congestion_category=Medium,0.029364766430780086,0.3437803692905734,1.3878807519273508,1415
+day_type=Weekday + time_band=Evening peak + weather_main=Clouds,congestion_category=High,0.016788760454064373,0.3514335360556038,1.3863714942211527,809
+day_type=Weekday + weather_main=Rain,congestion_category=Severe,0.029717558677651648,0.3448109800144474,1.3667357649055012,1432
+day_type=Weekend,congestion_category=Medium,0.09510863925955133,0.3345255474452555,1.3505179754310093,4583
+day_type=Weekday,congestion_category=Severe,0.24307385809450682,0.3396352248673413,1.3462204968892473,11713
+day_type=Weekend + weather_main=Rain,congestion_category=Medium,0.01041774752526615,0.33048057932850555,1.334187975544797,502
+weather_main=Mist,congestion_category=Low,0.040322078568908626,0.3266095142040679,1.3248869989857244,1943
+day_type=Weekend + weather_main=Clear,congestion_category=High,0.028244132234835122,0.3306608357628766,1.3044251897589632,1361
+day_type=Weekday + weather_main=Mist,congestion_category=Severe,0.02822337974972503,0.31686859273066165,1.2559798369591506,1360
+day_type=Weekday + weather_main=Clear,congestion_category=Severe,0.06018220681926661,0.31290461804056974,1.2402677329539307,2900
+day_type=Weekday + weather_main=Mist,congestion_category=Low,0.026853715732458962,0.30149114631873253,1.2229946853826723,1294
+day_type=Weekend + weather_main=Clouds,congestion_category=Medium,0.026583933426027766,0.30190902663209995,1.2188413426877514,1281

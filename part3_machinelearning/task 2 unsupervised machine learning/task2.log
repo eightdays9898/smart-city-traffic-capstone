@@ -1,0 +1,18 @@
+2026-12-06 00:23:33,300 | INFO | task2 | Loaded 48187 records
+2026-12-06 00:23:34,250 | INFO | task2 | k=2 silhouette=0.3724
+2026-12-06 00:23:35,170 | INFO | task2 | k=3 silhouette=0.4073
+2026-12-06 00:23:36,416 | INFO | task2 | k=4 silhouette=0.3819
+2026-12-06 00:23:37,403 | INFO | task2 | k=5 silhouette=0.4416
+2026-12-06 00:23:38,713 | INFO | task2 | k=6 silhouette=0.4587
+2026-12-06 00:23:40,386 | INFO | task2 | k=7 silhouette=0.4749
+2026-12-06 00:23:42,491 | INFO | task2 | k=8 silhouette=0.4591
+2026-12-06 00:23:43,311 | INFO | task2 | Saved figure: elbow.png
+2026-12-06 00:23:44,423 | INFO | task2 | Saved figure: silhouette.png
+2026-12-06 00:23:44,702 | INFO | task2 | Selected k=7 by sampled silhouette
+2026-12-06 00:23:51,911 | INFO | task2 | Saved figure: clusters_pca.png
+2026-12-06 00:23:53,904 | INFO | task2 | PCA explained variance: 0.732
+2026-12-06 00:23:57,030 | INFO | task2 | Saved figure: clusters_by_hour.png
+2026-12-06 00:23:59,148 | INFO | task2 | Frequent itemsets: 242
+2026-12-06 00:23:59,314 | INFO | task2 | Positive-lift congestion rules: 89
+2026-12-06 00:24:00,138 | INFO | task2 | Saved figure: top_rules.png
+2026-12-06 00:24:06,458 | INFO | task2 | Task 2 completed
