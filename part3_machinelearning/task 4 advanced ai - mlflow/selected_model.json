@@ -1,0 +1,29 @@
+{
+  "selected_model": "RF_light",
+  "run_id": "7490d4439dff46468406a76ffa5cc4d9",
+  "model_uri": "models:/m-3438bf9d68f3443495c72654dfa2f8aa",
+  "features": [
+    "hour",
+    "day_of_week",
+    "month",
+    "hour_sin",
+    "hour_cos",
+    "day_sin",
+    "day_cos",
+    "temp",
+    "rain_1h",
+    "snow_1h",
+    "clouds_all",
+    "is_weekend",
+    "is_holiday",
+    "is_raining",
+    "is_snowing",
+    "is_severe_weather",
+    "is_low_visibility",
+    "is_high_temperature",
+    "weather_main"
+  ],
+  "sklearn_version": "1.6.1",
+  "test_mae": 284.26972362950494,
+  "test_r2": 0.9344214513673968
+}

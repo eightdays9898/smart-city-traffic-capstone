@@ -1,0 +1,10 @@
+2026-12-06 03:09:58,866 | INFO | MLflow version: 3.18.0
+2026-12-06 03:12:05,433 | INFO | train: (33497, 25)
+2026-12-06 03:12:05,434 | INFO | validation: (7274, 25)
+2026-12-06 03:12:05,437 | INFO | test: (7416, 25)
+2026-12-06 03:13:47,563 | INFO | RF_light: {'val_mae': 274.6483283563803, 'val_r2': 0.9399472976489377, 'training_seconds': 3.0079697930000293}
+2026-12-06 03:14:04,306 | INFO | RF_medium: {'val_mae': 275.1548437163294, 'val_r2': 0.9418129821163196, 'training_seconds': 9.794657123999968}
+2026-12-06 03:14:36,192 | INFO | RF_task1: {'val_mae': 279.6874360819929, 'val_r2': 0.940740515512561, 'training_seconds': 16.52412667999988}
+2026-12-06 03:15:26,498 | INFO | Saved /content/capstone_part3/task4/figures/val_mae.png
+2026-12-06 03:15:26,946 | INFO | Saved /content/capstone_part3/task4/figures/training_seconds.png
+2026-12-06 03:15:31,959 | INFO | Task 4 completed
